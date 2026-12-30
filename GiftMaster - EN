@@ -22,10 +22,6 @@ When you search for a shop, the name you type goes to Apple Maps. If you allow i
 
 If you send a copy of a gift idea, it goes where you send it. A date you add to your calendar goes into the calendar you pick.
 
-## AI chat (optional)
-
-The chat is off until you enter your own API key from Anthropic. Then your messages, the people and gifts you attach, and the chat so far go to Anthropic, PBC in the USA, which answers them and can search the web to do so. This happens only if you agree before the first message. You can withdraw it at any time by removing the key in Settings. GiftMaster doesn't save chats. How long Anthropic keeps them depends on its terms and your account: https://www.anthropic.com/legal/privacy. The key is saved only in the Keychain of this device.
-
 ## Feedback
 
 If you write to us, we use your email address and message to answer you.
