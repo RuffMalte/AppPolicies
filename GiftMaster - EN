@@ -1,17 +1,41 @@
 ## Overview
 
-GiftMaster is a small, independent app built by a single developer. This privacy policy explains how your data is handled, or more accurately, how it isn't.
+GiftMaster has no account, no ads and no analytics. The app sends us none of your data.
 
-## Data Collection
+## What you enter
 
-**We collect no data. None.**
+People, birthdays, gifts, prices, photos, receipts and notes are saved on your device and, if you use iCloud, in your private iCloud database. We can't see it. Apple's privacy policy applies to iCloud. The paired Apple Watch gets a copy of what it shows. iOS can also show a gift you are still entering on your Lock Screen, your paired Apple Watch and Mac, and in CarPlay.
 
-GiftMaster does not collect, store, transmit, or process any personal information about you or your device. No analytics, no usage tracking, and no advertising identifiers.
+## Contacts and photos
 
-## Third Parties
+GiftMaster only imports the contacts and photos you pick. Receipts are read on your device.
 
-No data is shared with third parties because no data is collected in the first place. There are no third-party SDKs embedded for tracking or advertising purposes.
+## Links
+
+When you save a link, your device loads that page to find the name, picture and price. The shop sees that a device loads its page, as in a browser.
+
+## Shops and location
+
+When you search for a shop, the name you type goes to Apple Maps. If you allow it, your location is used in shopping mode to put nearby shops first. It is not saved and not sent.
+
+## Sharing
+
+If you send a copy of a gift idea, it goes where you send it. A date you add to your calendar goes into the calendar you pick.
+
+## AI chat (optional)
+
+The chat is off until you enter your own API key from Anthropic. Then your messages, the people and gifts you attach, and the chat so far go to Anthropic, PBC in the USA, which answers them and can search the web to do so. This happens only if you agree before the first message. You can withdraw it at any time by removing the key in Settings. GiftMaster doesn't save chats. How long Anthropic keeps them depends on its terms and your account: https://www.anthropic.com/legal/privacy. The key is saved only in the Keychain of this device.
+
+## Feedback
+
+If you write to us, we use your email address and message to answer you.
+
+## Your rights
+
+You can view, change, export and delete your data in the app at any time. Under the GDPR you have the right to access, correct and delete your data, and to complain to a supervisory authority.
 
 ## Contact
 
-If you have any questions about this policy, you can reach out via mail [parlays.glassy_3z@icloud.com](parlays.glassy_3z@icloud.com).
+Responsible: [name, postal address]
+
+If you have any questions about this policy, write to [parlays.glassy_3z@icloud.com](mailto:parlays.glassy_3z@icloud.com).
