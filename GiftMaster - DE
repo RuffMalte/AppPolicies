@@ -1,17 +1,37 @@
 ## Überblick
 
-GiftMaster ist eine kleine, unabhängige App, die von einem einzelnen Entwickler erstellt wurde. Diese Datenschutzerklärung erläutert, wie mit deinen Daten umgegangen wird, oder genauer gesagt, wie es nicht passiert.
+GiftMaster hat kein Konto, keine Werbung und keine Analyse. Die App schickt uns keine deiner Daten.
 
-## Datenerhebung
+## Was du einträgst
 
-**Wir erheben keinerlei Daten. Keine.**
+Personen, Geburtstage, Geschenke, Preise, Fotos, Kassenbons und Notizen werden auf deinem Gerät gespeichert und, wenn du iCloud nutzt, in deiner privaten iCloud-Datenbank. Wir können es nicht sehen. Für iCloud gilt die Datenschutzerklärung von Apple. Die gekoppelte Apple Watch bekommt eine Kopie dessen, was sie anzeigt. iOS kann ein Geschenk, das du gerade einträgst, auch auf dem Sperrbildschirm, der gekoppelten Apple Watch, deinem Mac und in CarPlay zeigen.
 
-GiftMaster erfasst, speichert, überträgt oder verarbeitet keine personenbezogenen Informationen über dich oder dein Gerät. Keine Analysen, kein NutzungsTracking, keine Werbe-IDs.
+## Kontakte und Fotos
 
-## Drittanbieter
+GiftMaster übernimmt nur die Kontakte und Fotos, die du auswählst. Kassenbons werden auf deinem Gerät gelesen.
 
-Da überhaupt keine Daten erhoben werden, werden auch keine Daten an Dritte weitergegeben. Es sind keine Drittanbieter-SDKs für Tracking- oder Werbezwecke eingebunden.
+## Links
+
+Speicherst du einen Link, lädt dein Gerät diese Seite, um Name, Bild und Preis zu finden. Der Shop sieht dabei wie bei einem Browser, dass ein Gerät seine Seite lädt. Die Datenschutzerklärung in der App wird genauso von GitHub geladen.
+
+## Läden und Standort
+
+Suchst du einen Laden, geht der eingegebene Name an Apple Karten. Wenn du es erlaubst, wird dein Standort im Einkaufsmodus genutzt, um Läden in der Nähe zuerst zu zeigen. Er wird nicht gespeichert und nicht gesendet.
+
+## Teilen
+
+Schickst du die Kopie einer Geschenkidee, geht sie dorthin, wohin du sie schickst. Ein Termin, den du einträgst, steht in dem Kalender, den du wählst.
+
+## Feedback
+
+Schreibst du uns, nutzen wir deine E-Mail-Adresse und deine Nachricht, um dir zu antworten.
+
+## Deine Rechte
+
+Du kannst deine Daten in der App jederzeit ansehen, ändern, exportieren und löschen. Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung und Löschung und kannst dich bei einer Aufsichtsbehörde beschweren.
 
 ## Kontakt
 
-Bei Fragen zu dieser Datenschutzerklärung kannst du dich per E-Mail an [parlays.glassy_3z@icloud.com](parlays.glassy_3z@icloud.com) wenden.
+Verantwortlich: [Name, Anschrift]
+
+Bei Fragen zu dieser Datenschutzerklärung schreib an [parlays.glassy_3z@icloud.com](mailto:parlays.glassy_3z@icloud.com).
